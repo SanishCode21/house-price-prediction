@@ -1,4 +1,4 @@
-# House Price Prediction — End-to-End ML Pipeline & Streamlit App (IITM MLP)
+# House Price Prediction - End-to-End ML Pipeline & Streamlit App (IITM MLP)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
@@ -8,7 +8,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Kaggle-Competition-20BEFF?logo=kaggle&logoColor=white)
 
-An end-to-end tabular machine learning project and interactive **Streamlit web application** built for the **IIT Madras BS in Data Science — Machine Learning Practice (MLP) Term 3, 2025 Kaggle Competition**. The pipeline predicts residential property prices (in ₹ Lakhs) across `10,000` training and `3,320` test listings through structured EDA, leak-free preprocessing, domain feature engineering, 7-model baseline benchmarking, hyperparameter tuning, weighted ensemble modeling, and `joblib` model deployment.
+An end-to-end tabular machine learning project and interactive **Streamlit web application** built for the **IIT Madras BS in Data Science - Machine Learning Practice (MLP) Term 3, 2025 Kaggle Competition**. The pipeline predicts residential property prices (in ₹ Lakhs) across `10,000` training and `3,320` test listings through structured EDA, leak-free preprocessing, domain feature engineering, 7-model baseline benchmarking, hyperparameter tuning, weighted ensemble modeling, and `joblib` model deployment.
 
 ---
 
@@ -135,5 +135,5 @@ Open the local URL shown in your terminal (default `http://localhost:8501`), ent
 
 ## Author
 
-**[Your Name]** — IIT Madras BS in Data Science  
-Connect on [LinkedIn]([Your LinkedIn Profile URL]) | Explore more projects on [GitHub]([Your GitHub Repository URL])
+**[Sanish Kumar]** — IIT Madras BS in Data Science  
+Connect on [LinkedIn]([https://www.linkedin.com/in/sanish-k-163679289/]) | Explore more projects on [GitHub]([https://github.com/SanishCode21])
