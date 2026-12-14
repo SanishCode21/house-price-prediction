@@ -13,8 +13,8 @@ ENV/
 .ipynb_checkpoints/
 
 # Datasets & competition outputs (keep datasets/README.md)
-datasets/*.csv
-datasets/*.zip
+#datasets/*.csv
+#datasets/*.zip
 submission.csv
 
 # IDE & OS metadata
