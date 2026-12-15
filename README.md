@@ -32,7 +32,23 @@ for residential house price prediction.
 
 <p align="center">
   <img
-    src="assets/streamlit-app.png"
+    src="assets/hpp3.png"
+    alt="House Price Prediction Streamlit Application"
+    width="850"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="assets/hpp2.png"
+    alt="House Price Prediction Streamlit Application"
+    width="850"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="assets/hpp1.png"
     alt="House Price Prediction Streamlit Application"
     width="850"
   />
