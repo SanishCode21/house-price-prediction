@@ -16,14 +16,27 @@ An end-to-end tabular machine learning project and interactive **Streamlit web a
 
 | Resource | Link |
 | :--- | :--- |
-| **GitHub Repository** | `[Your GitHub Repository URL]` |
-| **LinkedIn Profile** | `[Your LinkedIn Profile URL]` |
-| **Kaggle Competition** | [MLP Term 3 2025 Kaggle Assignment 1](https://www.kaggle.com/competitions/mlp-term-3-2025-kaggle-assignment-1) |
-| **Final Executed Notebook** | [`notebooks/house_price_prediction.ipynb`](./notebooks/house_price_prediction.ipynb) |
-| **Model Evaluation Report** | [`reports/model_evaluation.md`](./reports/model_evaluation.md) |
-| **Streamlit Web App** | [`app/streamlit_app.py`](./app/streamlit_app.py) |
+| **GitHub Repository** | https://github.com/SanishCode21 |
+| **LinkedIn Profile** | https://www.linkedin.com/in/sanish-k-163679289/ |
+| **Kaggle Competition** | [Kaggle](https://www.kaggle.com/competitions/mlp-term-3-2025-kaggle-assignment-1) |
+| **Final Executed Notebook** | [notebooks/house_price_prediction.ipynb](./notebooks/house_price_prediction.ipynb) |
+| **Model Evaluation Report** | [reports/model_evaluation.md](./reports/model_evaluation.md) |
+| **Streamlit Web App** | [app/streamlit_app.py](./app/streamlit_app.py) |
 
 ---
+
+## Application Preview
+
+The following screenshot shows the interactive Streamlit application
+for residential house price prediction.
+
+<p align="center">
+  <img
+    src="assets/streamlit-app.png"
+    alt="House Price Prediction Streamlit Application"
+    width="850"
+  />
+</p>
 
 ## Key Results at a Glance
 
@@ -39,30 +52,35 @@ For full evaluation tables, hyperparameters, and error analysis, see [`reports/m
 ## Repository Structure
 
 ```text
-house-price-prediction-mlp-iitm/
-│
-├── README.md                                 # Project overview, setup, workflow, and links
+house-price-prediction/
 │
 ├── app/
-│   └── streamlit_app.py                      # Interactive Streamlit web application
+│   ├── streamlit_app.py          # Main Streamlit application
+│   ├── config.py                 # Paths and application constants
+│   │
+│   ├── components/
+│   │   ├── __init__.py
+│   │   ├── styles.py             # CSS and page styling
+│   │   └── footer.py             # Author information and social links
+│   │
+│   └── utils/
+│       ├── __init__.py
+│       ├── model_loader.py       # Load trained model bundle
+│       ├── preprocessing.py     # Feature engineering and preprocessing
+│       └── predictor.py          # Individual and ensemble predictions
 │
 ├── models/
-│   └── README.md                             # Instructions for placing house_price_model.joblib
+│   └── house_price_model.joblib
 │
 ├── notebooks/
-│   ├── house_price_prediction.ipynb          # Final unified notebook (with joblib export)
-│   ├── 23f3001252-ka1.ipynb                  # Earlier ensemble experimentation notebook
-│   └── 23f3001252-mlp-ka1.ipynb              # Earlier EDA, baseline & tuning notebook
+│   └── house_price_prediction.ipynb
 │
-├── datasets/
-│   └── README.md                             # Instructions to download Kaggle CSV files
+├── assets/
+│   └── streamlit-app.png         # Application screenshot
 │
-├── reports/
-│   └── model_evaluation.md                   # Detailed evaluation metrics, tuning & deployment notes
-│
-├── requirements.txt                          # Python dependencies (ML + Streamlit)
-│
-└── .gitignore                                # Git ignore rules for data, cache & checkpoints
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
 ---
@@ -98,11 +116,16 @@ The unified pipeline in [`notebooks/house_price_prediction.ipynb`](./notebooks/h
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/SanishCode21/house-price-prediction.git
 cd house-price-prediction-mlp-iitm
 python -m venv venv
 source venv/bin/activate        # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
+
+Ensure the exported model bundle is available at:
+
+models/house_price_model.joblib
+
 ```
 
 ### 2. Export the Trained Model Bundle (`house_price_model.joblib`)
@@ -135,5 +158,8 @@ Open the local URL shown in your terminal (default `http://localhost:8501`), ent
 
 ## Author
 
-**[Sanish Kumar]** — IIT Madras BS in Data Science  
-Connect on [LinkedIn]([https://www.linkedin.com/in/sanish-k-163679289/]) | Explore more projects on [GitHub]([https://github.com/SanishCode21])
+**Sanish Kumar** - IIT Madras BS in Data Science  
+
+Connect on LinkedIn: https://www.linkedin.com/in/sanish-k-163679289/
+
+Explore more projects on GitHub : https://github.com/SanishCode21
